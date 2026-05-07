@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── SEO PRIMARY ── -->
+  <title>Ezequiel Riente — Desarrollador Web Frontend | EquiCode</title>
+  <meta name="description"
+    content="Desarrollador Web Frontend especializado en React, JavaScript y Node.js. Diseño interfaces modernas, accesibles y escalables. Disponible para proyectos freelance · Buenos Aires, Argentina.">
+  <meta name="keywords"
+    content="desarrollador web frontend, React, JavaScript, Node.js, HTML5, CSS3, Vue, freelance, Buenos Aires, Argentina, EquiCode, Ezequiel Riente, portfolio">
+  <meta name="author" content="Ezequiel Riente">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://equi-code.netlify.app/">
+
+  <!-- ── OPEN GRAPH ── -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://equi-code.netlify.app/">
+  <meta property="og:title" content="Ezequiel Riente — Desarrollador Web Frontend | EquiCode">
+  <meta property="og:description"
+    content="Desarrollador Web Frontend especializado en React, JavaScript y Node.js. Interfaces modernas, accesibles y escalables · Buenos Aires, Argentina.">
+  <meta property="og:image" content="https://equi-code.netlify.app/img/fotoPerfil.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="EquiCode — Ezequiel Riente">
+
+  <!-- ── TWITTER CARD ── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://equi-code.netlify.app/">
+  <meta name="twitter:title" content="Ezequiel Riente — Desarrollador Web Frontend | EquiCode">
+  <meta name="twitter:description" content="Frontend Developer · React · JS · Node.js · Buenos Aires 🇦🇷">
+  <meta name="twitter:image" content="https://equi-code.netlify.app/img/fotoPerfil.jpg">
+
+  <!-- ── STRUCTURED DATA ── -->
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ezequiel Riente","url":"https://equi-code.netlify.app/","image":"https://equi-code.netlify.app/img/fotoPerfil.jpg","jobTitle":"Desarrollador Web Frontend","description":"Desarrollador Web Frontend especializado en React, JavaScript y Node.js.","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"sameAs":["https://github.com/Equi-Code","https://equi-code.netlify.app/"],"knowsAbout":["React","JavaScript","Node.js","HTML5","CSS3","Vue.js","Python","MongoDB","Express","Socket.IO"],"worksFor":{"@type":"Organization","name":"EquiCode — Freelance"}}
+</script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"EquiCode — Ezequiel Riente","url":"https://equi-code.netlify.app/","description":"Portfolio de Ezequiel Riente, Desarrollador Web Frontend en Buenos Aires.","author":{"@type":"Person","name":"Ezequiel Riente"}}
+</script>
+
+  
+
+  <!-- ── FONTS ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Iconos Font awesome -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="icon" type="image/svg+xml" href="./asset/Favicon.png">
+
+  <link rel="stylesheet" href="./css/stylesPort.css">
+
+
+</head>
+
+<body>
+
+  <!-- ── SPLASH ── -->
+  <div id="splash" role="status" aria-label="Cargando portfolio">
+    <div class="splash-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"
+        stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9" transform="rotate(-90 12 12)" />
+        <line x1="10" y1="17" x2="18" y2="17" />
+      </svg>
+    </div>
+    <div class="splash-name">EquiCode</div>
+    <div class="splash-bar">
+      <div class="splash-fill"></div>
+    </div>
+  </div>
+
+  <header>
+
+    <!-- ── NAV ── -->
+    <nav class="nav" role="navigation" aria-label="Navegación principal">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="EquiCode - inicio">
+          <div class="nav-logo-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" transform="rotate(-90 12 12)" />
+              <line x1="10" y1="17" x2="18" y2="17" />
+            </svg>
+          </div>
+          EquiCode
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#about" data-es="Sobre mí" data-en="About">Sobre mí</a></li>
+          <li><a href="#experience" data-es="Experiencia" data-en="Experience">Experiencia</a></li>
+          <li><a href="#education" data-es="Estudios" data-en="Education">Estudios</a></li>
+          <li><a href="#projects" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+          <li><a href="#services" data-es="Servicios" data-en="Services">Servicios</a></li>
+        </ul>
+
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma">
+          <button class="lang-btn active" id="btn-es" onclick="setLang('es')" aria-pressed="true">ES</button>
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#contact" class="nav-cta">Hablemos →</a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false"
+          aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ── MOBILE MENU ── -->
+    <nav class="nav-mobile" id="mobile-nav" role="navigation" aria-label="Menú móvil">
+      <a href="#about" class="mobile-link" data-es="Sobre mí" data-en="About">Sobre mí</a>
+      <a href="#experience" class="mobile-link" data-es="Experiencia" data-en="Experience">Experiencia</a>
+      <a href="#education" class="mobile-link" data-es="Estudios" data-en="Education">Estudios</a>
+      <a href="#projects" class="mobile-link" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="#services" class="mobile-link" data-es="Servicios" data-en="Services">Servicios</a>
+      <a href="#contact" class="mobile-cta" data-es="Hablemos →" data-en="Contact →">Hablemos →</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section id="hero" aria-label="Presentación">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-dots" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-chip"><span class="hero-chip-dot"></span><span data-es="Disponible para proyectos"
+              data-en="Available for projects"> Disponible para proyectos</span></div>
+          <h1 class="hero-title">
+            <span data-es="Desarrollador" data-en="Developer">Desarrollador</span><br>
+            <span class="line2" data-es="Web Frontend" data-en="Web Frontend">Web Frontend</span><br>
+            <span data-es="en Buenos Aires" data-en="in Buenos Aires">en Buenos Aires</span>
+          </h1>
+          <p class="hero-desc"><span
+              data-es="Transformo ideas en experiencias digitales modernas, accesibles y escalables. Frontend con React, interfaces que conectan con las personas."
+              data-en="I turn ideas into modern, accessible and scalable digital experiences. React frontend, interfaces that connect with people.">Transformo
+              ideas en experiencias digitales modernas, accesibles y escalables. Frontend con React, interfaces que
+              conectan con las personas.</span></p>
+          <div class="hero-btns">
+            <a href="#projects" class="btn-primary" data-es="Ver proyectos →" data-en="View projects →">Ver proyectos
+              →</a>
+            <a href="#contact" class="btn-secondary" data-es="Contactar" data-en="Contact">Contactar</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-val">5+</div>
+              <div class="stat-label"><span data-es="Proyectos" data-en="Projects">Proyectos</span></div>
+            </div>
+            <div>
+              <div class="stat-val">13</div>
+              <div class="stat-label"><span data-es="Años finanzas" data-en="Finance years">Años finanzas</span></div>
+            </div>
+            <div>
+              <div class="stat-val">2024</div>
+              <div class="stat-label"><span data-es="Dev desde" data-en="Dev since">Dev desde</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo-col">
+          <!-- <div class="hero-tag-exp">
+            <div class="num">Front End</div>
+            <div class="lbl">Especialidad</div>
+          </div> -->
+          <div class="hero-photo-frame">
+            <img id="hero-photo" src="./asset/Foto Perfil.jpeg" data-dark="./asset/Nueva foto perfil 2.jpeg"
+              data-light="./asset/Nueva foto perfil.jpeg" alt="Ezequiel Riente">
+            <div class="hero-photo-corner corner-tl" aria-hidden="true"></div>
+            <div class="hero-photo-corner corner-tr" aria-hidden="true"></div>
+            <div class="hero-photo-corner corner-bl" aria-hidden="true"></div>
+            <div class="hero-photo-corner corner-br" aria-hidden="true"></div>
+            <div class="hero-photo-badge"><span class="dot"></span><span data-es="Disponible" data-en="Available">
+                Disponible</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="about" aria-label="Sobre mí">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal-left">
+            <div class="section-eyebrow">Sobre mí</div>
+            <h2 class="section-title">Código limpio,<br><span class="hl">impacto real</span></h2>
+            <div class="about-body">
+              <p>Soy <strong>Ezequiel Riente</strong>, Desarrollador Web Frontend apasionado por transformar ideas en
+                experiencias digitales únicas. Mi objetivo es crear sitios web modernos, accesibles y fáciles de usar.
+              </p>
+              <p>Vengo de 13 años en el sector financiero como agente bursátil, lo que me da una mirada única: entiendo
+                tanto el código como el impacto real en el negocio. Esa combinación me hace un desarrollador que piensa
+                en resultados.</p>
+            </div>
+            <div class="skills-wrap">
+              <div class="skills-label">Stack principal</div>
+              <div class="skills-chips">
+                <span class="chip"><span class="chip-dot" style="background:#61dafb"></span>React</span>
+                <span class="chip"><span class="chip-dot" style="background:#f7df1e"></span>JavaScript</span>
+                <span class="chip"><span class="chip-dot" style="background:#e34f26"></span>HTML5</span>
+                <span class="chip"><span class="chip-dot" style="background:#1572b6"></span>CSS3</span>
+                <span class="chip"><span class="chip-dot" style="background:#41b883"></span>Vue.js</span>
+                <span class="chip"><span class="chip-dot" style="background:#68a063"></span>Node.js</span>
+                <span class="chip"><span class="chip-dot" style="background:#4db33d"></span>MongoDB</span>
+                <span class="chip"><span class="chip-dot" style="background:#3776ab"></span>Python</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-cards reveal">
+            <div class="about-card">
+              <div class="about-card-icon">⚡</div>
+              <div>
+                <h3>Performance primero</h3>
+                <p>Código optimizado, carga rápida y Lighthouse scores que marcan la diferencia.</p>
+              </div>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">🎨</div>
+              <div>
+                <h3>UI/UX centrada en el usuario</h3>
+                <p>Interfaces intuitivas que convierten visitantes en clientes. Diseño que comunica.</p>
+              </div>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">📱</div>
+              <div>
+                <h3>Mobile-first siempre</h3>
+                <p>Responsive real — no solo que "se ve bien" en mobile. Probado en dispositivos reales.</p>
+              </div>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">🤝</div>
+              <div>
+                <h3>Comunicación clara</h3>
+                <p>Actualizaciones constantes, entregas en tiempo y explicaciones sin tecnicismos innecesarios.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EXPERIENCE ── -->
+    <section id="experience" aria-label="Experiencia laboral">
+      <div class="container">
+        <div class="section-eyebrow">Trayectoria</div>
+        <h2 class="section-title">Experiencia <span class="hl">laboral</span></h2>
+        <div class="exp-grid">
+          <div class="timeline reveal-left">
+            <div class="tl-item">
+              <div class="tl-card">
+                <div class="tl-date">📅 2024 — Presente</div>
+                <div class="tl-title">Desarrollador Web Frontend</div>
+                <div class="tl-company">🚀 Freelance — EquiCode</div>
+                <p class="tl-desc">Diseño y desarrollo de sitios web modernos y optimizados. Implementación de
+                  interfaces con HTML, CSS, JavaScript y frameworks como React, Angular y Vue. Proyecto final:
+                  e-commerce con Node.js, Express, MongoDB y Socket.IO.</p>
+                <div class="tl-tags">
+                  <span class="tl-tag">React</span><span class="tl-tag">Vue.js</span><span
+                    class="tl-tag">Node.js</span><span class="tl-tag">MongoDB</span><span class="tl-tag">Express</span>
+                </div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-card">
+                <div class="tl-date">📅 2010 — 2023</div>
+                <div class="tl-title">Oficial Sr. de Negocios</div>
+                <div class="tl-company">🏦 Banco de Valores</div>
+                <p class="tl-desc">13 años como agente bursátil. Gestión de carteras de inversión, asesoramiento
+                  financiero personalizado y análisis de mercados de capitales. Atención de clientes institucionales y
+                  personas de alto patrimonio.</p>
+                <div class="tl-tags">
+                  <span class="tl-tag">Finanzas</span><span class="tl-tag">Inversiones</span><span
+                    class="tl-tag">Mercado de Capitales</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal">
+            <div class="profile-card">
+              <div class="profile-card-title" data-es="Perfil profesional" data-en="Professional profile">Perfil
+                profesional</div>
+              <p>Combinación única de <strong>13 años en el sector financiero</strong> con formación intensiva en
+                desarrollo web. Esa trayectoria dual me permite entender el impacto real de cada solución digital en el
+                negocio.</p>
+              <div class="profile-items">
+                <div class="profile-item">
+                  <div class="profile-item-icon">💼</div>
+                  <div><small data-es="Sector anterior" data-en="Previous sector">Sector anterior</small><span>Banca
+                      &amp; Finanzas — 13 años</span></div>
+                </div>
+                <div class="profile-item">
+                  <div class="profile-item-icon">💻</div>
+                  <div><small data-es="Especialidad actual" data-en="Current specialty">Especialidad
+                      actual</small><span>Desarrollo Web Frontend</span></div>
+                </div>
+                <div class="profile-item">
+                  <div class="profile-item-icon">📍</div>
+                  <div><small data-es="Ubicación" data-en="Location">Ubicación</small><span
+                      data-es="Buenos Aires, Argentina 🇦🇷" data-en="Buenos Aires, Argentina 🇦🇷">Buenos Aires,
+                      Argentina 🇦🇷</span></div>
+                </div>
+                <div class="profile-item">
+                  <div class="profile-item-icon">🌐</div>
+                  <div><small data-es="Disponibilidad" data-en="Availability">Disponibilidad</small><span
+                      data-es="Proyectos freelance &amp; remoto" data-en="Freelance &amp; remote projects">Proyectos
+                      freelance &amp; remoto</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EDUCATION ── -->
+    <section id="education" aria-label="Estudios y certificaciones">
+      <div class="container">
+        <div class="section-eyebrow" data-es="Formación" data-en="Education">Formación</div>
+        <h2 class="section-title"> <span class="hl" data-es="Estudios y" data-en="Studies and">Estudios y</span> <span
+            class="hl" data-es="certificaciones" data-en="certifications">certificaciones</span></h2>
+        <div class="exp-grid">
+          <div class="timeline reveal-left">
+            <div class="tl-item">
+              <div class="tl-card">
+                <div class="tl-date">📅 2023 — 2024</div>
+                <div class="tl-title">Carrera Desarrollo Front-End React</div>
+                <div class="tl-company">🎓 Coder House</div>
+                <p class="tl-desc">Carrera intensiva de desarrollo frontend con foco en React. Proyecto final:
+                  e-commerce completo con Node.js, Express, MongoDB, Handlebars y Socket.IO.</p>
+                <div class="tl-tags"><span class="tl-tag">React</span><span class="tl-tag">Node.js</span><span
+                    class="tl-tag">MongoDB</span><span class="tl-tag">Socket.IO</span></div>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-card">
+                <div class="tl-date">📅 2024-2026</div>
+                <div class="tl-title">Desarrollo de Aplicaciones Web – Node.js</div>
+                <div class="tl-company">🎓 Ministerio de Educación Gobierno de la Ciudad</div>
+                <p class="tl-desc">Carrera intensiva de desarrollo de aplicaciones con foco en React, Front, Python y
+                  Backend con Node.js. Proyecto final: e-commerce completo con Node.js, Express, MongoDB,
+                  Handlebars,Socket.IO y desplegado en Vercel</p>
+                <div class="tl-tags"><span class="tl-tag">React</span><span class="tl-tag">Node.js</span><span
+                    class="tl-tag">MongoDB</span><span class="tl-tag">Socket.IO</span></div>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-card">
+                <div class="tl-date">📅 2024-2026</div>
+                <div class="tl-title">Desarrollo de Interfaces Web</div>
+                <div class="tl-company">🎓 Ministerio de Educación Gobierno de la Ciudad</div>
+                <p class="tl-desc">Desarrollo de Interfaces Web, integrando tres una formación sólida en programación,
+                  desarrollo web visual e interacción con JavaScript y React.</p>
+                <div class="tl-tags"><span class="tl-tag">React</span><span class="tl-tag">Node.js</span><span
+                    class="tl-tag">MongoDB</span><span class="tl-tag">Socket.IO</span></div>
+              </div>
+            </div>
+
+          </div>
+          <div class="reveal">
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon">⚛️</div>
+                <div class="cert-info"><small>Frontend · ESOL · 2024</small><strong>Carrera Desarrollo Front-End
+                    React</strong><span>React, Node.js, Express, MongoDB, Socket.IO</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">🟨</div>
+                <div class="cert-info"><small>JavaScript · 2023</small><strong>Front End — JavaScript</strong><span>DOM,
+                    ES6+, APIs REST, Async/Await, Fetch</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">🌐</div>
+                <div class="cert-info"><small>Desarrollo Web · 2023</small><strong>Curso Desarrollo
+                    Web</strong><span>HTML5, CSS3, Flexbox, Grid, Responsive Design</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">🐍</div>
+                <div class="cert-info"><small>Python · Teclab · 2023</small><strong>Iniciación a la Programación con
+                    Python</strong><span>Lógica, POO, aplicaciones de consola</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section id="projects" aria-label="Proyectos">
+      <div class="container">
+        <div class="section-eyebrow">Portafolio</div>
+        <h2 class="section-title">Proyectos <span class="hl">destacados</span></h2>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb" style="background:linear-gradient(135deg,#0f2027,#1a2a3a)">🛒</div>
+            <div class="project-body">
+              <div class="project-tags"><span class="project-tag">React</span><span
+                  class="project-tag">Node.js</span><span class="project-tag">MongoDB</span></div>
+              <h3 class="project-title">Bagrie Shop</h3>
+              <p class="project-desc">Plataforma de comercio electrónico desarrollada con React y consumo de API.
+                Carrito de compras, gestión de productos y checkout completo.</p>
+              <div class="project-links">
+                <a href="https://bagrieshop.netlify.app/" class="project-link" target="_blank" rel="noopener">Demo →</a>
+                <a href="https://github.com/Equi-Code/proyecto-bagrie.git" class="project-link gh" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb" style="background:linear-gradient(135deg,#0f1f2e,#0a1628)">📊</div>
+            <div class="project-body">
+              <div class="project-tags"><span class="project-tag">Node.js</span><span
+                  class="project-tag">Express</span><span class="project-tag">Socket.IO</span></div>
+              <h3 class="project-title">E-commerce Esol</h3>
+              <p class="project-desc">API y sistema de gestión de productos con carritos de compra, desarrollado con
+                Node.js, Express, MongoDB, Handlebars y Socket.IO.</p>
+              <div class="project-links">
+                <a href="https://github.com/Equi-Code/Proyecto-Final-Esol.git" class="project-link gh" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb" style="background:linear-gradient(135deg,#1a1200,#2a1e00)">💰</div>
+            <div class="project-body">
+              <div class="project-tags"><span class="project-tag">JavaScript</span><span
+                  class="project-tag">APIs</span><span class="project-tag">Finanzas</span></div>
+              <h3 class="project-title">Cotizaciones Financieras</h3>
+              <p class="project-desc">Aplicación web en JavaScript para cálculo de plazos fijos y consulta de
+                información financiera en tiempo real.</p>
+              <div class="project-links">
+                <a href="https://equi-code.github.io/bagriecotizaciones/" class="project-link" target="_blank"
+                  rel="noopener">Demo →</a>
+                <a href="https://github.com/Equi-Code/bagriecotizaciones.git" class="project-link gh" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb" style="background:linear-gradient(135deg,#0d1f12,#0a1a10)">🌐</div>
+            <div class="project-body">
+              <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span
+                  class="project-tag">JavaScript</span></div>
+              <h3 class="project-title">OESTECH</h3>
+              <p class="project-desc">Sitio web corporativo desarrollado con tecnologías frontend modernas. Diseño
+                responsive, animaciones y performance optimizada.</p>
+              <div class="project-links">
+                <a href="https://equi-code.github.io/OESTECH/" class="project-link" target="_blank" rel="noopener">Demo
+                  →</a>
+                <a href="https://github.com/Equi-Code/OESTECH.git" class="project-link gh" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb" style="background:linear-gradient(135deg,#1a0f2e,#120a22)">🐍</div>
+            <div class="project-body">
+              <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">POO</span><span
+                  class="project-tag">Consola</span></div>
+              <h3 class="project-title">Gestión de Productos</h3>
+              <p class="project-desc">Aplicación de consola que permite gestionar un inventario de productos. CRUD
+                completo con programación orientada a objetos en Python.</p>
+              <div class="project-links">
+                <a href="https://github.com/Equi-Code/Gestion-de-Productos.git" class="project-link gh" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb" style="background:linear-gradient(135deg,#0f1a2e,#0a1220)">⚡</div>
+            <div class="project-body">
+              <div class="project-tags"><span class="project-tag">Node Js</span><span
+                  class="project-tag">APIs</span><span class="project-tag">UX</span></div>
+              <h3 class="project-title">Back-End-Node-JS-PF</h3>
+              <p class="project-desc">Este proyecto implementa un API RESTful backend utilizando una arquitectura por
+                capas (Controllers → Services → Models → Data → Routes → Middleware), autenticación con JWT,
+                persistencia en Firebase Firestore, configuración mediante dotenv, servidor Express con CORS habilitado,
+                y deploy listo para Vercel.</p>
+              <div class="project-links">
+                <a href="https://back-end-node-js-pf-r7nu.vercel.app/" class="project-link" target="_blank"
+                  rel="noopener">Demo
+                  →</a>
+                <a href="https://github.com/Equi-Code/Back-End-Node-JS-PF.git" class="project-link gh" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── STACK ── -->
+    <section id="stack" aria-label="Stack tecnológico">
+      <div class="container">
+        <div class="section-eyebrow">Tecnologías</div>
+        <h2 class="section-title">Mi <span class="hl">stack</span></h2>
+        <div class="stack-grid">
+          <div class="stack-item reveal">
+            <div class="stack-icon">⚛️</div>
+            <div class="stack-name">React</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🟨</div>
+            <div class="stack-name">JavaScript</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🌐</div>
+            <div class="stack-name">HTML5</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🎨</div>
+            <div class="stack-name">CSS3</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">💚</div>
+            <div class="stack-name">Vue.js</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🟢</div>
+            <div class="stack-name">Node.js</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🍃</div>
+            <div class="stack-name">MongoDB</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🐍</div>
+            <div class="stack-name">Python</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🔥</div>
+            <div class="stack-name">Express</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">📡</div>
+            <div class="stack-name">Socket.IO</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">▲</div>
+            <div class="stack-name">Netlify</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-icon">🐙</div>
+            <div class="stack-name">GitHub</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section id="services" aria-label="Servicios">
+      <div class="container">
+        <div class="section-eyebrow">Servicios</div>
+        <h2 class="section-title">¿En qué puedo <span class="hl">ayudarte</span>?</h2>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">🌐</div>
+            <h3 class="service-title">Desarrollo Web</h3>
+            <p class="service-desc">Aplicaciones web modernas con React, Vue y Node.js. Código limpio, escalable y bien
+              documentado.</p>
+            <ul class="service-list">
+              <li>React / Vue / JavaScript</li>
+              <li>APIs REST y consumo de datos</li>
+              <li>Optimización SEO y performance</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🚀</div>
+            <h3 class="service-title">Landing Pages</h3>
+            <p class="service-desc">Páginas de aterrizaje optimizadas para conversión, con diseño atractivo y carga
+              rápida.</p>
+            <ul class="service-list">
+              <li>Diseño orientado a conversión</li>
+              <li>Responsive y mobile-first</li>
+              <li>Entrega rápida</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🛒</div>
+            <h3 class="service-title">E-Commerce</h3>
+            <p class="service-desc">Tiendas online completas con carrito, pasarela de pagos y panel de gestión de
+              productos.</p>
+            <ul class="service-list">
+              <li>Carrito y checkout completo</li>
+              <li>Gestión de productos</li>
+              <li>Integración de APIs de pago</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🔧</div>
+            <h3 class="service-title">Consultoría Frontend</h3>
+            <p class="service-desc">Revisión de código, mejoras de performance y asesoramiento técnico para tu proyecto.
+            </p>
+            <ul class="service-list">
+              <li>Code review y auditoría</li>
+              <li>Optimización de performance</li>
+              <li>Accesibilidad web (a11y)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" aria-label="Contacto">
+      <div class="container">
+        <div class="section-eyebrow">Contacto</div>
+        <h2 class="section-title">Empecemos a <span class="hl">trabajar</span></h2>
+        <div class="contact-grid">
+          <div class="contact-info-body reveal-left">
+            <p>¿Tenés un proyecto en mente? Hablemos. Estoy disponible para proyectos freelance, colaboraciones y
+              trabajo remoto.</p>
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div class="contact-detail-icon">📧</div>
+                <div><small>Email</small><span>ezequielrientecode@gmail.com</span></div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon">📍</div>
+                <div><small>Ubicación</small><span>Buenos Aires, Argentina 🇦🇷</span></div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon">⏰</div>
+                <div><small>Disponibilidad</small><span>Lun–Vie · 9:00–18:00 ART</span></div>
+              </div>
+            </div>
+            <div class="socials">
+              <a href="https://github.com/Equi-Code" class="social" target="_blank" rel="noopener"
+                aria-label="GitHub de Ezequiel Riente">⚡</a>
+              <a href="https://equi-code.netlify.app/" class="social" target="_blank" rel="noopener"
+                aria-label="Portfolio EquiCode">🌐</a>
+              <a href="https://www.linkedin.com/in/ezequielnicolasriente/" class="social" target="_blank" rel="noopener"
+                aria-label="LinkedIn">💼</a>
+              <a href="https://www.instagram.com/equi_code/" class="social" target="_blank" rel="noopener"
+                aria-label="Instagram">📸</a>
+            </div>
+          </div>
+
+          <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"
+            class="contact-form reveal">
+
+            <input type="hidden" name="form-name" value="contact">
+
+
+            <p hidden>
+              <label>No llenar esto: <input name="bot-field"></label>
+            </p>
+
+            <div class="form-row">
+              <div class="form-group"><label for="f-name">Nombre</label><input type="text" id="f-name" name="name"
+                  placeholder="Tu nombre" autocomplete="name"></div>
+              <div class="form-group"><label for="f-email">Email</label><input type="email" id="f-email" name="email"
+                  placeholder="tu@email.com" autocomplete="email"></div>
+            </div>
+
+            <div class="form-group"><label for="f-subject">Asunto</label><input type="text" id="f-subject"
+                name="subject" placeholder="¿En qué te puedo ayudar?"></div>
+            <div class="form-group"><label for="f-message">Mensaje</label><textarea id="f-message" name="message"
+                rows="5" placeholder="Contame sobre tu proyecto..."></textarea></div>
+            <button type="submit" class="form-submit" id="submit-btn">Enviar mensaje →</button>
+
+          </form>
+
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Contenedor de botones flotantes -->
+  <div class="btn-float-container">
+    <a href="https://wa.me/+5491139259252" target="_blank" class="btn-float whatsapp" rel="noopener noreferrer"
+      title="whatsapp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <div class="footer-logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9" transform="rotate(-90 12 12)" />
+            <line x1="10" y1="17" x2="18" y2="17" />
+          </svg>
+        </div>
+        EquiCode
+      </div>
+      <small>© 2025 Ezequiel Riente — Todos los derechos reservados</small>
+      <div class="footer-avail">Disponible para proyectos</div>
+    </div>
+  </footer>
+
+  <!-- <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script> -->
+  <!-- ── THEME TOGGLE ── -->
+
+  <div class="btn-float-container">
+    <button class="btn-float theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+      <span class="icon-moon">🌙</span>
+      <span class="icon-sun">☀️</span>
+    </button>
+
+    <a href="https://wa.me/..." class="btn-float whatsapp" target="_blank" rel="noopener noreferrer" title="whatsapp">
+      <i class="fab fa-whatsapp"></i>
+      <i class="fab fa-whatsapp" style="display: none;"></i>
+    </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="./js/main.js"></script>
+
+
+
+
+</body>
+
+</html>
